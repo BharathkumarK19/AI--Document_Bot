@@ -1,0 +1,43 @@
+Layer 2 → Real-world validation 🚀
+🔥 How to test properly (important)
+
+Don’t just ask random questions—be intentional.
+
+✅ Step 1 — Ingest YouTube content
+
+Make sure:
+
+transcript is clean
+chunking works
+embeddings created
+✅ Step 2 — Create 5–10 meaningful questions
+
+Examples:
+
+"What is the main topic of the video?"
+"What problem is being solved?"
+"Explain the key concept discussed"
+"What are the steps explained?"
+"Summarize the video"
+
+👉 These test different behaviors:
+
+retrieval
+reasoning
+summarization
+✅ Step 3 — Run your pipeline
+
+Capture:
+
+{
+  "question": "...",
+  "answer": "...",
+  "context": [...]
+}
+✅ Step 4 — Run evaluation manually
+
+Use your existing:
+
+semantic_similarity
+faithfulness_llm
+context_faithfulness

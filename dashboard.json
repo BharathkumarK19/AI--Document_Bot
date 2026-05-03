@@ -1,0 +1,180 @@
+[
+  {
+    "id": 1777086809,
+    "timestamp": "2026-04-25T08:43:29.435279",
+    "data": {
+      "id": 1777106576447,
+      "savedAt": "2026-04-25T08:42:56.447Z",
+      "title": "Understanding Self-Attention",
+      "core_insight": "Each token gathers context from others.",
+      "difficulty": "Beginner",
+      "usefulness": "High",
+      "analysis": {
+        "title": "Understanding Self-Attention",
+        "overview": "Self-attention links each token with the others. It builds context-aware meaning efficiently.",
+        "step_by_step": [
+          {
+            "step": 1,
+            "title": "Embeddings",
+            "explanation": "Turn tokens into vectors."
+          },
+          {
+            "step": 2,
+            "title": "QKV",
+            "explanation": "Create query, key, value vectors."
+          },
+          {
+            "step": 3,
+            "title": "Attention",
+            "explanation": "Compare tokens and assign importance."
+          },
+          {
+            "step": 4,
+            "title": "Output",
+            "explanation": "Blend information into richer vectors."
+          }
+        ],
+        "key_concepts": [
+          {
+            "name": "Embeddings",
+            "meaning": "Vector form of tokens.",
+            "importance": "Makes tokens processable."
+          },
+          {
+            "name": "QKV",
+            "meaning": "Three vectors for attention.",
+            "importance": "Supports token comparison."
+          },
+          {
+            "name": "Attention Weights",
+            "meaning": "Importance scores across tokens.",
+            "importance": "Highlights useful context."
+          },
+          {
+            "name": "Context Output",
+            "meaning": "Updated token representations.",
+            "importance": "Carries richer meaning."
+          }
+        ],
+        "step_mapping": {
+          "Embeddings": [
+            "Embeddings"
+          ],
+          "QKV": [
+            "QKV"
+          ],
+          "Attention": [
+            "Attention Weights"
+          ],
+          "Output": [
+            "Context Output"
+          ]
+        },
+        "analogy": "Like rereading nearby words before deciding one word's meaning.",
+        "core_insight": "Each token gathers context from others.",
+        "learning_flow": "Tokens -> Embeddings -> QKV -> Attention -> Output",
+        "input_type": "Token sequence",
+        "output": "Context vectors",
+        "outcome_line": "Tokens become context-aware representations.",
+        "difficulty": "Beginner",
+        "usefulness": "High",
+        "why_useful": "Powers modern language models.",
+        "recommended_next_steps": [
+          "Study multi-head attention",
+          "Build toy example"
+        ],
+        "fallback_used": true,
+        "fallback_reason": "Expecting ',' delimiter: line 1 column 925 (char 924)"
+      }
+    }
+  },
+  {
+    "id": 1777088640,
+    "timestamp": "2026-04-25T09:14:00.065039",
+    "data": {
+      "id": 1777108440052,
+      "savedAt": "2026-04-25T09:14:00.052Z",
+      "title": "Understanding Msn",
+      "core_insight": "The process converts input into useful output.",
+      "difficulty": "Beginner",
+      "usefulness": "High",
+      "analysis": {
+        "title": "Understanding Msn",
+        "overview": "This topic follows a clear input-to-output process. The steps show how the final result is produced.",
+        "step_by_step": [
+          {
+            "step": 1,
+            "title": "Input",
+            "explanation": "Start with the source information."
+          },
+          {
+            "step": 2,
+            "title": "Encode",
+            "explanation": "Turn content into usable signals."
+          },
+          {
+            "step": 3,
+            "title": "Process",
+            "explanation": "Apply the main transformation step."
+          },
+          {
+            "step": 4,
+            "title": "Output",
+            "explanation": "Produce the final useful result."
+          }
+        ],
+        "key_concepts": [
+          {
+            "name": "Input",
+            "meaning": "The starting information.",
+            "importance": "Begins the process."
+          },
+          {
+            "name": "Representation",
+            "meaning": "A usable internal form.",
+            "importance": "Supports processing."
+          },
+          {
+            "name": "Transformation",
+            "meaning": "The main operation applied.",
+            "importance": "Creates the result."
+          },
+          {
+            "name": "Output",
+            "meaning": "The final produced result.",
+            "importance": "Shows the outcome."
+          }
+        ],
+        "step_mapping": {
+          "Input": [
+            "Input"
+          ],
+          "Encode": [
+            "Representation"
+          ],
+          "Process": [
+            "Transformation"
+          ],
+          "Output": [
+            "Output"
+          ]
+        },
+        "analogy": "Like turning ingredients into a finished meal.",
+        "core_insight": "The process converts input into useful output.",
+        "learning_flow": "Input -> Encoding -> Processing -> Output",
+        "input_type": "Source content",
+        "output": "Useful result",
+        "outcome_line": "Input becomes a meaningful result.",
+        "difficulty": "Beginner",
+        "usefulness": "High",
+        "why_useful": "Helps learners grasp the full pipeline.",
+        "recommended_next_steps": [
+          "Review each step",
+          "Try small example"
+        ],
+        "fallback_used": true,
+        "fallback_reason": "Expecting ',' delimiter: line 1 column 1107 (char 1106)"
+      }
+    }
+  }
+]
